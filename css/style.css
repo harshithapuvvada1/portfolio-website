@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+    background-color:#f4f4f4;
+    color:#333;
+}
+
+/* HEADER */
+
+header{
+    background-color:#222;
+    padding:20px;
+}
+
+/* NAVIGATION */
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav li{
+    display:inline;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#00bcd4;
+}
+
+/* MAIN CONTENT */
+
+main{
+    padding:50px 20px;
+}
+
+/* SECTIONS */
+
+section{
+    background-color:white;
+    padding:60px 20px;
+    border-radius:12px;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+/* HEADINGS */
+
+h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+/* PARAGRAPHS */
+
+p{
+    font-size:22px;
+}
+
+/* PROJECT ARTICLES */
+
+article{
+    padding:20px;
+}
+
+/* CONTACT FORM */
+
+form{
+    max-width:500px;
+    margin:auto;
+    text-align:left;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+label{
+    font-size:20px;
+    font-weight:bold;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+/* BUTTON */
+
+button{
+    background-color:#222;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    width:200px;
+    margin:auto;
+}
+
+button:hover{
+    background-color:#00bcd4;
+}
+
+/* FOOTER */
+
+footer{
+    background-color:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* ACCESSIBILITY */
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus{
+    outline:3px solid blue;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+nav ul{
+    flex-direction:column;
+}
+
+h1{
+    font-size:36px;
+}
+
+h2{
+    font-size:28px;
+}
+
+p{
+    font-size:18px;
+}
+
+section{
+    padding:40px 15px;
+}
+
+}
